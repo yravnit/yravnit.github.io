@@ -1,0 +1,706 @@
+{
+ "total": 468,
+ "repos": 11,
+ "items": [
+  {
+   "d": "2026-11-24T16:59:29.000+05:30",
+   "s": "7df5e57",
+   "r": "yravnit/yravnit",
+   "m": "Bold and brighten stack row labels, contact line and private repo pill",
+   "u": "https://github.com/yravnit/yravnit/commit/7df5e57145a4e9cf2ac50b4af006a8d1f537044d"
+  },
+  {
+   "d": "2026-11-24T16:41:59.000+05:30",
+   "s": "49c2524",
+   "r": "yravnit/yravnit",
+   "m": "Play all project media at once as animated WebP, bump card and stack type",
+   "u": "https://github.com/yravnit/yravnit/commit/49c2524e33cb2513a45aee1a0def3c475839d2b9"
+  },
+  {
+   "d": "2026-11-24T12:28:55.000+05:30",
+   "s": "6b4a23d",
+   "r": "yravnit/yravnit",
+   "m": "Profile README with generated hero, project cards, stack and links",
+   "u": "https://github.com/yravnit/yravnit/commit/6b4a23df0f784291751cf0d4221116283314f8a9"
+  },
+  {
+   "d": "2026-11-20T22:09:34.000+05:30",
+   "s": "4a0e165",
+   "r": "yravnit/snag",
+   "m": "Update handoff with deploy status",
+   "u": "https://github.com/yravnit/snag/commit/4a0e1657568ab3195ece0d865f78005ccae9dd00"
+  },
+  {
+   "d": "2026-11-20T22:09:33.000+05:30",
+   "s": "a733d4a",
+   "r": "yravnit/snag",
+   "m": "Ship Snag QA/PM agent: live audit pipeline, dashboard, exports, pre-deploy hardening",
+   "u": "https://github.com/yravnit/snag/commit/a733d4a1d90ee543f00c31328c54e8e71148c8b6"
+  },
+  {
+   "d": "2026-11-20T19:59:49.000+05:30",
+   "s": "5b24d65",
+   "r": "yravnit/snag",
+   "m": "Initial commit from Create Next App",
+   "u": "https://github.com/yravnit/snag/commit/5b24d65c3fd548b250e09b1d8630a62378fe2ddd"
+  },
+  {
+   "d": "2026-11-16T14:22:35.000+05:30",
+   "s": "83dbe87",
+   "r": "yravnit/drag",
+   "m": "update HANDOFF.md",
+   "u": "https://github.com/yravnit/drag/commit/83dbe87ce48da9265092f55c1a6f1bff343f3d60"
+  },
+  {
+   "d": "2026-11-16T10:15:07.000+05:30",
+   "s": "06aa141",
+   "r": "yravnit/drag",
+   "m": "update AGENTS.md",
+   "u": "https://github.com/yravnit/drag/commit/06aa1417dba903b7cd56bab472bd12aed44ca6a2"
+  },
+  {
+   "d": "2026-11-15T21:12:17.000+05:30",
+   "s": "9fcd8f2",
+   "r": "yravnit/Turfi",
+   "m": "update readme",
+   "u": "https://github.com/yravnit/Turfi/commit/9fcd8f2057e0049ff3b13a5f06a6bb253910a32b"
+  },
+  {
+   "d": "2026-11-15T19:48:22.000+05:30",
+   "s": "6cdfc66",
+   "r": "yravnit/drag",
+   "m": "add STATS.md",
+   "u": "https://github.com/yravnit/drag/commit/6cdfc66a2124b15ab07b02fb80f40c674daf6840"
+  },
+  {
+   "d": "2026-11-15T16:05:39.000+05:30",
+   "s": "0717380",
+   "r": "yravnit/drag",
+   "m": "update retriever for eval benchmarks",
+   "u": "https://github.com/yravnit/drag/commit/07173800f5bac4946cfb6ad8ced5a512ea4ef8e4"
+  },
+  {
+   "d": "2026-11-15T12:30:14.000+05:30",
+   "s": "db85b9b",
+   "r": "yravnit/drag",
+   "m": "add repo retrieval quality eval",
+   "u": "https://github.com/yravnit/drag/commit/db85b9beca481d58833ca7757979608645b15bc6"
+  },
+  {
+   "d": "2026-11-14T20:15:51.000+05:30",
+   "s": "af88686",
+   "r": "yravnit/drag",
+   "m": "add db retrieval benchmark",
+   "u": "https://github.com/yravnit/drag/commit/af886863e84e5156b53d0b049e0bc7b15fc5a20d"
+  },
+  {
+   "d": "2026-11-14T18:36:40.000+05:30",
+   "s": "e36085b",
+   "r": "yravnit/Turfi",
+   "m": "add chat bubble widget",
+   "u": "https://github.com/yravnit/Turfi/commit/e36085b33b3af113fee4c2ae5ce32e2fc5660615"
+  },
+  {
+   "d": "2026-11-14T15:40:28.000+05:30",
+   "s": "0852673",
+   "r": "yravnit/drag",
+   "m": "add incremental index benchmark",
+   "u": "https://github.com/yravnit/drag/commit/085267349f7add83f164a2e5d639a4748af155fa"
+  },
+  {
+   "d": "2026-11-14T11:25:17.000+05:30",
+   "s": "83733ab",
+   "r": "yravnit/drag",
+   "m": "add parser benchmark script",
+   "u": "https://github.com/yravnit/drag/commit/83733ab75d3245d12f394608952baabca2354d21"
+  },
+  {
+   "d": "2026-11-13T18:55:42.000+05:30",
+   "s": "d537739",
+   "r": "yravnit/drag",
+   "m": "add petclinic eval dataset",
+   "u": "https://github.com/yravnit/drag/commit/d537739202a9051714bfd816911b63b3ba8c7169"
+  },
+  {
+   "d": "2026-11-13T13:10:05.000+05:30",
+   "s": "c176dcb",
+   "r": "yravnit/drag",
+   "m": "add langCheck eval helper",
+   "u": "https://github.com/yravnit/drag/commit/c176dcb56cb6813a0ff7f4c31a19f9bb14183abc"
+  },
+  {
+   "d": "2026-11-13T11:44:09.000+05:30",
+   "s": "63a2bd1",
+   "r": "yravnit/Turfi",
+   "m": "setup user, owner and admin routes",
+   "u": "https://github.com/yravnit/Turfi/commit/63a2bd11a14bdf427a7055d2fd5c38ba3c351fdf"
+  },
+  {
+   "d": "2026-11-12T19:20:33.000+05:30",
+   "s": "98afad5",
+   "r": "yravnit/drag",
+   "m": "update workspaceComponents test",
+   "u": "https://github.com/yravnit/drag/commit/98afad509430fdf41e6bc3dd0a7c175b8296abc5"
+  },
+  {
+   "d": "2026-11-12T11:45:19.000+05:30",
+   "s": "9bf57fb",
+   "r": "yravnit/drag",
+   "m": "update modelSelectorDefault test",
+   "u": "https://github.com/yravnit/drag/commit/9bf57fbb81d2eb0c4db82873f762d1d5f4f8d48a"
+  },
+  {
+   "d": "2026-11-11T16:30:48.000+05:30",
+   "s": "aea6fa1",
+   "r": "yravnit/drag",
+   "m": "update workspace page layout",
+   "u": "https://github.com/yravnit/drag/commit/aea6fa15ce599571e549dd2e061326bd5f32d12e"
+  },
+  {
+   "d": "2026-11-11T16:19:22.000+05:30",
+   "s": "410a06f",
+   "r": "yravnit/Turfi",
+   "m": "add admin dashboard",
+   "u": "https://github.com/yravnit/Turfi/commit/410a06f0b254399ddaad350f79bfd682db3cc461"
+  },
+  {
+   "d": "2026-11-10T21:05:11.000+05:30",
+   "s": "3e163e7",
+   "r": "yravnit/drag",
+   "m": "update ThinkingBlock",
+   "u": "https://github.com/yravnit/drag/commit/3e163e76d136b688a787034c63a29f9857681d96"
+  },
+  {
+   "d": "2026-11-10T14:17:24.000+05:30",
+   "s": "1340d21",
+   "r": "yravnit/drag",
+   "m": "update MermaidBlock",
+   "u": "https://github.com/yravnit/drag/commit/1340d215f8bb2ded303fb0989809c467fc5ac6fc"
+  },
+  {
+   "d": "2026-11-09T20:41:58.000+05:30",
+   "s": "5a91990",
+   "r": "yravnit/drag",
+   "m": "update MessageList",
+   "u": "https://github.com/yravnit/drag/commit/5a91990c865e77ea03db4916f62b9c862c49ee13"
+  },
+  {
+   "d": "2026-11-09T20:04:53.000+05:30",
+   "s": "976aaf7",
+   "r": "yravnit/Turfi",
+   "m": "add owner navigation and turf management",
+   "u": "https://github.com/yravnit/Turfi/commit/976aaf7955f1ce8e6285df8df5b02a2077c251fc"
+  },
+  {
+   "d": "2026-11-09T12:08:35.000+05:30",
+   "s": "3684aaf",
+   "r": "yravnit/drag",
+   "m": "update MessageBubble",
+   "u": "https://github.com/yravnit/drag/commit/3684aaf2e63a2d357a9f9599a6291851f31c4dd2"
+  },
+  {
+   "d": "2026-11-08T18:22:16.000+05:30",
+   "s": "895d398",
+   "r": "yravnit/drag",
+   "m": "update ModelSelector",
+   "u": "https://github.com/yravnit/drag/commit/895d398b8e3dbc5b8a6648b8ce033b9e00c5805e"
+  },
+  {
+   "d": "2026-11-07T15:50:43.000+05:30",
+   "s": "deb23e6",
+   "r": "yravnit/drag",
+   "m": "update workspace Composer",
+   "u": "https://github.com/yravnit/drag/commit/deb23e6e3c5f926f11712fa63056ed847234b48c"
+  },
+  {
+   "d": "2026-11-07T14:27:16.000+05:30",
+   "s": "b1b175d",
+   "r": "yravnit/Turfi",
+   "m": "add owner registration and approval flow",
+   "u": "https://github.com/yravnit/Turfi/commit/b1b175d050f77d9e21b79a9b7c7c82f4f6579bc2"
+  },
+  {
+   "d": "2026-11-06T21:14:09.000+05:30",
+   "s": "d3db1e1",
+   "r": "yravnit/drag",
+   "m": "update PlanUsageModal",
+   "u": "https://github.com/yravnit/drag/commit/d3db1e1be5619e9efda9c536a012b15b88f97782"
+  },
+  {
+   "d": "2026-11-06T11:36:52.000+05:30",
+   "s": "35dbffd",
+   "r": "yravnit/drag",
+   "m": "update GitHubRepoPicker",
+   "u": "https://github.com/yravnit/drag/commit/35dbffd7308add95a995873c6d502daf5547ce43"
+  },
+  {
+   "d": "2026-11-05T19:03:17.000+05:30",
+   "s": "070c24e",
+   "r": "yravnit/drag",
+   "m": "update workspace ConversationList",
+   "u": "https://github.com/yravnit/drag/commit/070c24efa9f63cca72203328c1a6ed01711a3167"
+  },
+  {
+   "d": "2026-11-05T17:55:31.000+05:30",
+   "s": "c6bc478",
+   "r": "yravnit/Turfi",
+   "m": "build my bookings page and filters",
+   "u": "https://github.com/yravnit/Turfi/commit/c6bc4789c3fb4878b72e2bca08884fb4db829bfc"
+  },
+  {
+   "d": "2026-11-04T16:44:29.000+05:30",
+   "s": "b16d1bc",
+   "r": "yravnit/drag",
+   "m": "update workspace RepoList",
+   "u": "https://github.com/yravnit/drag/commit/b16d1bc46323b5d04db29908fe0d4ca9c823fe74"
+  },
+  {
+   "d": "2026-11-03T13:28:04.000+05:30",
+   "s": "84780c2",
+   "r": "yravnit/drag",
+   "m": "redesign workspace Sidebar",
+   "u": "https://github.com/yravnit/drag/commit/84780c29ffdfcf7a6da3ab4672a454d09b9e6959"
+  },
+  {
+   "d": "2026-11-03T12:18:45.000+05:30",
+   "s": "f4fdd7c",
+   "r": "yravnit/Turfi",
+   "m": "add my bookings api and helpers",
+   "u": "https://github.com/yravnit/Turfi/commit/f4fdd7c2f9b2c5cbaa663a99ea40b8a03d10abb4"
+  },
+  {
+   "d": "2026-11-02T20:11:38.000+05:30",
+   "s": "d8a0629",
+   "r": "yravnit/drag",
+   "m": "add dragReorder helper for workspace",
+   "u": "https://github.com/yravnit/drag/commit/d8a0629c9852cb325a60a22563dfeb11cb2099c9"
+  },
+  {
+   "d": "2026-11-01T19:42:08.000+05:30",
+   "s": "f5bcb7b",
+   "r": "yravnit/Turfi",
+   "m": "finish checkout flow and payment",
+   "u": "https://github.com/yravnit/Turfi/commit/f5bcb7b0d101e7ad006ff170277b785c4e1b5dd3"
+  },
+  {
+   "d": "2026-11-01T17:52:10.000+05:30",
+   "s": "91f3b99",
+   "r": "yravnit/drag",
+   "m": "update landing Header and ThemeToggle",
+   "u": "https://github.com/yravnit/drag/commit/91f3b998cd2cd2d5a7f12f88b5a86e198975d481"
+  },
+  {
+   "d": "2026-10-31T12:19:47.000+05:30",
+   "s": "9511223",
+   "r": "yravnit/drag",
+   "m": "remove unused Spinner component",
+   "u": "https://github.com/yravnit/drag/commit/951122342a8fe37f4aa22b091ea35d2ef5f7cb06"
+  },
+  {
+   "d": "2026-10-30T19:45:31.000+05:30",
+   "s": "cdd8c83",
+   "r": "yravnit/drag",
+   "m": "update Drawer ui primitive",
+   "u": "https://github.com/yravnit/drag/commit/cdd8c836ee7f9a2a66f66eec3a3e5b0124097708"
+  },
+  {
+   "d": "2026-10-30T15:33:12.000+05:30",
+   "s": "01869e4",
+   "r": "yravnit/Turfi",
+   "m": "add checkout stepper and turf selection",
+   "u": "https://github.com/yravnit/Turfi/commit/01869e4d5df80928d14bd80a1caec0a8aaf73c85"
+  },
+  {
+   "d": "2026-10-30T12:15:10.000+05:30",
+   "s": "ce1fe61",
+   "r": "yravnit/drag",
+   "m": "update Modal ui primitive",
+   "u": "https://github.com/yravnit/drag/commit/ce1fe614c82eb5a2c97e4877321e87ff2de69ea7"
+  },
+  {
+   "d": "2026-10-29T14:40:55.000+05:30",
+   "s": "50b27fc",
+   "r": "yravnit/drag",
+   "m": "update Button and IconButton ui primitives",
+   "u": "https://github.com/yravnit/drag/commit/50b27fcd3e0155a5fee16449f935900b2831b259"
+  },
+  {
+   "d": "2026-10-28T19:15:02.000+05:30",
+   "s": "07052bf",
+   "r": "yravnit/drag",
+   "m": "add useModalOverlay hook",
+   "u": "https://github.com/yravnit/drag/commit/07052bf959bd6e852700491121f6081194a4b981"
+  },
+  {
+   "d": "2026-10-28T18:09:50.000+05:30",
+   "s": "45aefc9",
+   "r": "yravnit/Turfi",
+   "m": "add turf details and reviews",
+   "u": "https://github.com/yravnit/Turfi/commit/45aefc97d85c0fd7cfb78eedaaf1c551548b45a4"
+  },
+  {
+   "d": "2026-10-27T16:37:44.000+05:30",
+   "s": "cd5462f",
+   "r": "yravnit/drag",
+   "m": "update globals css tokens",
+   "u": "https://github.com/yravnit/drag/commit/cd5462fa59bb22ca0acb47e4f942d94e16062302"
+  },
+  {
+   "d": "2026-10-26T19:08:45.000+05:30",
+   "s": "ec39402",
+   "r": "yravnit/drag",
+   "m": "update eslint config",
+   "u": "https://github.com/yravnit/drag/commit/ec39402640620441750749c8bf34503bcd6bd6bd"
+  },
+  {
+   "d": "2026-10-26T13:47:26.000+05:30",
+   "s": "efa6e64",
+   "r": "yravnit/Turfi",
+   "m": "add turf listing and map components",
+   "u": "https://github.com/yravnit/Turfi/commit/efa6e64e28bbae3e387e5ce9698cd03041f90161"
+  },
+  {
+   "d": "2026-10-26T11:22:18.000+05:30",
+   "s": "5b0f415",
+   "r": "yravnit/drag",
+   "m": "update package.json and lockfile",
+   "u": "https://github.com/yravnit/drag/commit/5b0f415f7ae519080e8f80322cc8b114c2db40c0"
+  },
+  {
+   "d": "2026-10-25T15:48:23.000+05:30",
+   "s": "6bfcb23",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend script helpers",
+   "u": "https://github.com/yravnit/drag/commit/6bfcb232e06ee0e20122e174540dc32888be6c35"
+  },
+  {
+   "d": "2026-10-24T21:04:15.000+05:30",
+   "s": "814afed",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend scripts",
+   "u": "https://github.com/yravnit/drag/commit/814afed0cdbb17cf9df8ef782d02bb6d6bb1b49f"
+  },
+  {
+   "d": "2026-10-24T20:14:33.000+05:30",
+   "s": "07b9220",
+   "r": "yravnit/Turfi",
+   "m": "add contact, venue and business pages",
+   "u": "https://github.com/yravnit/Turfi/commit/07b9220dc342da0cbc80f4ecd2a184787c74a335"
+  },
+  {
+   "d": "2026-10-23T17:10:49.000+05:30",
+   "s": "a9ef92c",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend layout and motion refs",
+   "u": "https://github.com/yravnit/drag/commit/a9ef92c7a4e88c935cebf60293f1522612659c34"
+  },
+  {
+   "d": "2026-10-22T16:38:04.000+05:30",
+   "s": "5191abe",
+   "r": "yravnit/Turfi",
+   "m": "build home page sections and banners",
+   "u": "https://github.com/yravnit/Turfi/commit/5191abecd91cc66f2af46328483e815a553dcecc"
+  },
+  {
+   "d": "2026-10-22T12:55:34.000+05:30",
+   "s": "e29768a",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend colour and type refs",
+   "u": "https://github.com/yravnit/drag/commit/e29768acbd9e8c8c9f6b187c0885f1fee87070de"
+  },
+  {
+   "d": "2026-10-21T18:42:07.000+05:30",
+   "s": "985f69a",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend layout library",
+   "u": "https://github.com/yravnit/drag/commit/985f69adbf42be15609515145f4dc9aad54b3ff9"
+  },
+  {
+   "d": "2026-10-20T15:18:12.000+05:30",
+   "s": "08924ed",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend palette and type library",
+   "u": "https://github.com/yravnit/drag/commit/08924ed4e5d811a4d16671918008a06f43ca227d"
+  },
+  {
+   "d": "2026-10-20T11:55:19.000+05:30",
+   "s": "b6c0e38",
+   "r": "yravnit/Turfi",
+   "m": "add auth pages for login, verify and reset",
+   "u": "https://github.com/yravnit/Turfi/commit/b6c0e3839aa10b1fa500326626d8903daedb9075"
+  },
+  {
+   "d": "2026-10-19T20:33:50.000+05:30",
+   "s": "0523493",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend base assets",
+   "u": "https://github.com/yravnit/drag/commit/05234939c52da3337896ab4ebd0b3fcadd8e9a1c"
+  },
+  {
+   "d": "2026-10-18T19:22:41.000+05:30",
+   "s": "98bb428",
+   "r": "yravnit/Turfi",
+   "m": "add navbar, hero and background components",
+   "u": "https://github.com/yravnit/Turfi/commit/98bb4288858a533bf926ceb6e4dd66d3fd9029fa"
+  },
+  {
+   "d": "2026-10-18T14:05:19.000+05:30",
+   "s": "7a61851",
+   "r": "yravnit/drag",
+   "m": "add design-taste-frontend skill core",
+   "u": "https://github.com/yravnit/drag/commit/7a61851bf351c6eec153c8b7f456072f00b51da4"
+  },
+  {
+   "d": "2026-10-17T19:20:41.000+05:30",
+   "s": "a551f82",
+   "r": "yravnit/drag",
+   "m": "add ui-sdk styling and testing refs",
+   "u": "https://github.com/yravnit/drag/commit/a551f82dc9d695fa0c60b447f928c96e4e31a1db"
+  },
+  {
+   "d": "2026-10-16T14:15:07.000+05:30",
+   "s": "d566f08",
+   "r": "yravnit/Turfi",
+   "m": "setup app context and redux store",
+   "u": "https://github.com/yravnit/Turfi/commit/d566f0844787a88e88b467c583820cded8bad88e"
+  },
+  {
+   "d": "2026-10-16T11:45:22.000+05:30",
+   "s": "db3f223",
+   "r": "yravnit/drag",
+   "m": "add ui-sdk component and pattern refs",
+   "u": "https://github.com/yravnit/drag/commit/db3f2237e0641c0f61cfc4287db6bf217e29fb6b"
+  },
+  {
+   "d": "2026-10-15T16:12:08.000+05:30",
+   "s": "affa3b4",
+   "r": "yravnit/drag",
+   "m": "add ui-sdk skill docs",
+   "u": "https://github.com/yravnit/drag/commit/affa3b405d9e6efa6398957d40154297e09f6bf3"
+  },
+  {
+   "d": "2026-10-15T01:32:07.000+05:30",
+   "s": "41bd2bc",
+   "r": "yravnit/MLBC_Project",
+   "m": "fronted overhaul",
+   "u": "https://github.com/yravnit/MLBC_Project/commit/41bd2bc836350165df1ac35c2d6651622519a738"
+  },
+  {
+   "d": "2026-10-14T21:29:13.000+05:30",
+   "s": "934b982",
+   "r": "yravnit/drag",
+   "m": "Merge pull request #10 from yravnit/frontend",
+   "u": "https://github.com/yravnit/drag/commit/934b982121af2feb5c64706488559e5b173a8d66"
+  },
+  {
+   "d": "2026-10-14T21:21:33.000+05:30",
+   "s": "da5bbd4",
+   "r": "yravnit/drag",
+   "m": "chore: lint cleanup unused staleMs; document verify rule in AGENTS",
+   "u": "https://github.com/yravnit/drag/commit/da5bbd4ca8eb71a77515db8d59f11862f27e0383"
+  },
+  {
+   "d": "2026-10-14T21:16:02.000+05:30",
+   "s": "97c8442",
+   "r": "yravnit/drag",
+   "m": "fix(ingest+chat): only expired leases mark stalled ingests; preserve retry turn on pre-insert failures",
+   "u": "https://github.com/yravnit/drag/commit/97c844210f503ed85de9c17f9cc3b540016ba6ec"
+  },
+  {
+   "d": "2026-10-14T17:30:52.000+05:30",
+   "s": "d537669",
+   "r": "yravnit/Turfi",
+   "m": "add static assets and media files",
+   "u": "https://github.com/yravnit/Turfi/commit/d537669d5b6d0e16bb9bc55cd3502b2aef91ae72"
+  },
+  {
+   "d": "2026-10-14T13:52:33.000+05:30",
+   "s": "796efdb",
+   "r": "yravnit/drag",
+   "m": "fix: stabilize ingestion failure, chat recovery, and uploader input handling",
+   "u": "https://github.com/yravnit/drag/commit/796efdb80c6ff2fb8fb1f41f461ffd6b7591744a"
+  },
+  {
+   "d": "2026-10-14T02:26:40.000+05:30",
+   "s": "d715326",
+   "r": "yravnit/drag",
+   "m": "fix: lease bugs and handoff updates",
+   "u": "https://github.com/yravnit/drag/commit/d715326749219dbbce2d6a6ca5b17540699d1492"
+  },
+  {
+   "d": "2026-10-14T02:14:23.000+05:30",
+   "s": "bc50127",
+   "r": "yravnit/drag",
+   "m": "fix: review remediation for stale leases, status updates, retry, and restart gating",
+   "u": "https://github.com/yravnit/drag/commit/bc50127586b48b2a81ac25f425ce0eb4ea38f694"
+  },
+  {
+   "d": "2026-10-14T00:14:08.000+05:30",
+   "s": "48c5471",
+   "r": "yravnit/MLBC_Project",
+   "m": "Initial commit",
+   "u": "https://github.com/yravnit/MLBC_Project/commit/48c54714ff0718fd1e0b246680948b47f8c17d9c"
+  },
+  {
+   "d": "2026-10-12T12:48:29.000+05:30",
+   "s": "b46f5cc",
+   "r": "yravnit/Turfi",
+   "m": "init react client with vite and tailwind",
+   "u": "https://github.com/yravnit/Turfi/commit/b46f5cc38300440754a116891ac35e780a0f0ccb"
+  },
+  {
+   "d": "2026-10-12T01:30:06.000+05:30",
+   "s": "61576dd",
+   "r": "yravnit/CyberRisk",
+   "m": "Implemented Auth and local DB",
+   "u": "https://github.com/yravnit/CyberRisk/commit/61576dd83e33dd15d635753d8c2c2c18325df0a7"
+  },
+  {
+   "d": "2026-10-11T23:56:40.000+05:30",
+   "s": "24cdcdc",
+   "r": "yravnit/drag",
+   "m": "feat: add ingestion crash recovery, unready repo chat guards, and workspace UX improvements",
+   "u": "https://github.com/yravnit/drag/commit/24cdcdc98b0e49ffc7dba777603bb72daefebf4c"
+  },
+  {
+   "d": "2026-10-10T21:05:14.000+05:30",
+   "s": "02d67d3",
+   "r": "yravnit/Turfi",
+   "m": "add booking and payment endpoints",
+   "u": "https://github.com/yravnit/Turfi/commit/02d67d330be29ecbd46d6b4eb1856859f784abf6"
+  },
+  {
+   "d": "2026-10-09T02:56:44.000+05:30",
+   "s": "3f3bd14",
+   "r": "yravnit/drag",
+   "m": "Merge pull request #9 from yravnit/frontend",
+   "u": "https://github.com/yravnit/drag/commit/3f3bd146e1851cbc21ca16e6b1ca8f8f719f9c66"
+  },
+  {
+   "d": "2026-10-09T02:56:31.000+05:30",
+   "s": "9b9b91b",
+   "r": "yravnit/drag",
+   "m": "Merge branch 'main' into frontend",
+   "u": "https://github.com/yravnit/drag/commit/9b9b91bc0bf399695c13cceb312bae5ee55f0acf"
+  },
+  {
+   "d": "2026-10-09T02:55:57.000+05:30",
+   "s": "43f3d30",
+   "r": "yravnit/drag",
+   "m": "feat: made all fonts local, fixed regex in prvate data detection",
+   "u": "https://github.com/yravnit/drag/commit/43f3d301eeb80c202278869a55750a76bd79fdb7"
+  },
+  {
+   "d": "2026-10-09T02:20:16.000+05:30",
+   "s": "6aa0358",
+   "r": "yravnit/drag",
+   "m": "fix: vercel workflows memory optimizations",
+   "u": "https://github.com/yravnit/drag/commit/6aa035833dfa96a5b845457569988efca1a53575"
+  },
+  {
+   "d": "2026-10-09T00:59:54.000+05:30",
+   "s": "885de4d",
+   "r": "yravnit/drag",
+   "m": "Merge pull request #8 from yravnit/frontend",
+   "u": "https://github.com/yravnit/drag/commit/885de4d0e26e8ebaff939a2283d5e4379aa17186"
+  },
+  {
+   "d": "2026-10-09T00:57:47.000+05:30",
+   "s": "4601a3b",
+   "r": "yravnit/drag",
+   "m": "fix:  fixed StatsSection component overflow",
+   "u": "https://github.com/yravnit/drag/commit/4601a3bacd18ba63d25bd325868ebf78fd9ea3c2"
+  },
+  {
+   "d": "2026-10-09T00:36:57.000+05:30",
+   "s": "f5b5413",
+   "r": "yravnit/drag",
+   "m": "Merge pull request #7 from yravnit/yravnit-patch-1",
+   "u": "https://github.com/yravnit/drag/commit/f5b5413bea51216ca1e31281122c727b004de3c8"
+  },
+  {
+   "d": "2026-10-09T00:36:38.000+05:30",
+   "s": "b34cb60",
+   "r": "yravnit/drag",
+   "m": "fix: update readme for project info only",
+   "u": "https://github.com/yravnit/drag/commit/b34cb605539b3e664e078055bfaafb14f3eb3943"
+  },
+  {
+   "d": "2026-10-09T00:30:43.000+05:30",
+   "s": "08b6c52",
+   "r": "yravnit/drag",
+   "m": "Merge pull request #6 from yravnit/frontend",
+   "u": "https://github.com/yravnit/drag/commit/08b6c529cdda5201f3938fdc9d9ba7886b7a334b"
+  },
+  {
+   "d": "2026-10-09T00:23:27.000+05:30",
+   "s": "e429bd6",
+   "r": "yravnit/drag",
+   "m": "fix: make attempt_id migration idempotent and guard edit rollback against network errors",
+   "u": "https://github.com/yravnit/drag/commit/e429bd6ca950cbc7fe92003dff4943cc51047299"
+  },
+  {
+   "d": "2026-10-09T00:05:09.000+05:30",
+   "s": "85af10b",
+   "r": "yravnit/drag",
+   "m": " fix: claim regeneration atomically, guard edit rollbacks, and cap edit bubble height",
+   "u": "https://github.com/yravnit/drag/commit/85af10b8415904a12dc39c58998f68038ecbfa1c"
+  },
+  {
+   "d": "2026-10-08T23:37:37.000+05:30",
+   "s": "2b2ddf4",
+   "r": "yravnit/drag",
+   "m": " feat: add answer regeneration, harden workspace chat, and fix CI lockfile",
+   "u": "https://github.com/yravnit/drag/commit/2b2ddf47850a80c03e2c197acb0e3c67b9a299d8"
+  },
+  {
+   "d": "2026-10-08T22:40:03.000+05:30",
+   "s": "a50f988",
+   "r": "yravnit/drag",
+   "m": " feat: overhaul workspace layout, add inline message editing, and fix reasoning model thread titling",
+   "u": "https://github.com/yravnit/drag/commit/a50f988aaf835be236fdf090dc57dbbfea1cbfb7"
+  },
+  {
+   "d": "2026-10-08T15:25:38.000+05:30",
+   "s": "cbc4a12",
+   "r": "yravnit/Turfi",
+   "m": "add turf middleware, controller and routes",
+   "u": "https://github.com/yravnit/Turfi/commit/cbc4a12c4d9ecb8f61f7e1196f661ff069365b47"
+  },
+  {
+   "d": "2026-10-08T11:24:59.000+05:30",
+   "s": "a38566f",
+   "r": "yravnit/drag",
+   "m": "feat: auto-title threads from first question, tighten answer prompt, fix chat UI scroll/re-render",
+   "u": "https://github.com/yravnit/drag/commit/a38566fde1e0dd9615083d989ca70882aa56ad6d"
+  },
+  {
+   "d": "2026-10-08T00:15:21.000+05:30",
+   "s": "4141ec7",
+   "r": "yravnit/drag",
+   "m": "feat: add repository API routes and rate limiter with tests",
+   "u": "https://github.com/yravnit/drag/commit/4141ec79fad79acb1682dd7517b878d8dfec9d59"
+  },
+  {
+   "d": "2026-10-07T22:59:30.000+05:30",
+   "s": "6aec3fe",
+   "r": "yravnit/drag",
+   "m": "feat: add repository management API endpoint, rate limiter, and entitlement checks",
+   "u": "https://github.com/yravnit/drag/commit/6aec3fe73466adfbdc1ba5680a8693a718270179"
+  },
+  {
+   "d": "2026-10-07T22:16:04.000+05:30",
+   "s": "7d43d29",
+   "r": "yravnit/drag",
+   "m": "fix: refactor: update HANDOFF.md with corrected rate limiting, repository locking, and request scoping details",
+   "u": "https://github.com/yravnit/drag/commit/7d43d2950838fd38445baf287ea4e801513f11ad"
+  },
+  {
+   "d": "2026-10-07T20:33:09.000+05:30",
+   "s": "bb860d7",
+   "r": "yravnit/drag",
+   "m": "feat: add vector retrieval fusion and repository embedding workflows",
+   "u": "https://github.com/yravnit/drag/commit/bb860d702a70efa2d9938f9eec55be6cdbf8a029"
+  }
+ ]
+}

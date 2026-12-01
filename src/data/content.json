@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "title": "Ravnit",
+  "nameDisplayed": "Ravnit",
+  "logoWordmark": "RVNT",
+  "location": "Mumbai",
+  "timezone": "Asia/Kolkata",
+  "weather": {
+   "lat": 19.076,
+   "lon": 72.8777,
+   "fallbackTemp": 29,
+   "fallbackCode": 1
+  }
+ },
+ "bio": [
+  "Computer Science undergrad and Software Engineer.\nI build developer tools, AI agents, and systems software.",
+  "I'm currently an AI Engineer Intern at BankIQ, where I turn plain-English fraud policies into strict, production-ready rules. Outside work, I build tools that fix messy engineering and product workflows, from a code-search engine to a command-line shell written from scratch in Python."
+ ],
+ "bioLinks": [
+  {
+   "text": "BankIQ",
+   "href": "#exp",
+   "note": "underlined in the second paragraph, scrolls to Experience"
+  }
+ ],
+ "contact": [
+  {
+   "icon": "gmail",
+   "label": "yravnit@gmail.com",
+   "href": "mailto:yravnit@gmail.com"
+  },
+  {
+   "icon": "github",
+   "label": "GitHub",
+   "href": "https://github.com/yravnit"
+  },
+  {
+   "icon": "linkedin",
+   "label": "LinkedIn",
+   "href": "https://www.linkedin.com/in/yravnit"
+  },
+  {
+   "icon": "leetcode",
+   "label": "LeetCode",
+   "href": "https://leetcode.com/u/ravnit/"
+  },
+  {
+   "icon": "cv",
+   "label": "CV",
+   "href": "/cv.pdf"
+  }
+ ],
+ "experience": [
+  {
+   "org": "BankIQ",
+   "logo": "/logos/bankiq.png",
+   "role": "AI Engineer Intern",
+   "period": "Jul 2026 to Present",
+   "summary": [
+    "Built an AI assistant that turns plain-English fraud policies into schema-compliant rule configuration.",
+    "The pipeline uses intermediate representations and schema validation to keep every rule valid.",
+    "Deterministic DSL rendering cuts syntactic errors before rules apply."
+   ],
+   "note": "The user described this work as classified. Confirm the wording before publishing."
+  }
+ ],
+ "education": [
+  {
+   "school": "Lokmanya Tilak College of Engineering",
+   "logo": "/logos/ltce.png",
+   "detail": "B.E. in Computer Science, Koparkhairne",
+   "period": "Aug 2023 to Present"
+  },
+  {
+   "school": "K.J. Somaiya College of Science & Commerce",
+   "logo": "/logos/somaiya-vidyavihar.png",
+   "detail": "HSC, Science Stream",
+   "period": "Jul 2021 to Mar 2023"
+  }
+ ],
+ "projects": [
+  {
+   "id": "drag",
+   "name": "DRAG",
+   "live": "https://dvlpr-drag.vercel.app/",
+   "code": "https://github.com/yravnit/drag",
+   "summary": [
+    "Ask a question about a codebase in plain English and DRAG answers it.",
+    "Answers are grounded in the source files and cited back to them, across **13** programming languages.",
+    "The correct file lands in its top five results **98.6%** of the time.",
+    "Re-indexes only changed files for **4.3×** faster updates, with multi-tenant isolation, rate limits and tiered quotas."
+   ],
+   "stack": [
+    "nextdotjs",
+    "typescript",
+    "postgresql",
+    "vercel"
+   ],
+   "media": "/media/drag.gif"
+  },
+  {
+   "id": "psh",
+   "name": "PSH",
+   "live": null,
+   "code": "https://github.com/yravnit/PSH",
+   "summary": [
+    "A Unix-style interactive shell built from scratch in Python.",
+    "A custom state-machine parser handles **23,000+** commands per second.",
+    "Supports OS-level process pipelines and job control.",
+    "Verified with **170+** tests, including side-by-side comparisons against bash and dash on Linux, macOS and Windows."
+   ],
+   "stack": [
+    "python",
+    "pipes",
+    "fsm"
+   ],
+   "media": "/media/psh.gif",
+   "note": "The resume says \"23K+ parse ops/sec on a 750-case corpus\"; the copy above is the user's own wording."
+  },
+  {
+   "id": "snag",
+   "name": "Snag",
+   "live": "https://snag-agent.vercel.app/",
+   "code": "https://github.com/yravnit/snag",
+   "summary": [
+    "An AI agent that reads a company's public customer reviews and turns them into an engineering roadmap.",
+    "Groups complaints into **P0/P1** bugs, what to fix now versus later.",
+    "Ranks each fix by impact with the RICE framework.",
+    "Exports ready-to-use user stories to Markdown or Word."
+   ],
+   "stack": [
+    "nextdotjs",
+    "typescript",
+    "googlegemini",
+    "firecrawl",
+    "zod"
+   ],
+   "media": "/media/snag.gif"
+  }
+ ],
+ "github": {
+  "user": "yravnit",
+  "profile": "https://github.com/yravnit",
+  "excludeRepo": "yravnit/yravnit",
+  "recentCount": 5,
+  "maxWeeks": 26,
+  "minWeeks": 8
+ },
+ "stack": [
+  {
+   "label": "Languages",
+   "items": [
+    "python",
+    "typescript",
+    "javascript",
+    "cplusplus",
+    "sql"
+   ]
+  },
+  {
+   "label": "AI & Retrieval",
+   "items": [
+    "langgraph",
+    "langchain",
+    "rag",
+    "vec",
+    "huggingface"
+   ]
+  },
+  {
+   "label": "Web & APIs",
+   "items": [
+    "nextdotjs",
+    "react",
+    "nodedotjs",
+    "express"
+   ]
+  },
+  {
+   "label": "Data & Infra",
+   "items": [
+    "postgresql",
+    "mongodb",
+    "docker",
+    "cloudflareworkers",
+    "git"
+   ]
+  }
+ ],
+ "quote": {
+  "text": "\"Why always me ?\"",
+  "author": "- Mario Balotelli",
+  "font": "Instrument Serif italic"
+ },
+ "footer": {
+  "left": "© 2026 Ravnit. All rights reserved.",
+  "right": "llms.txt"
+ },
+ "removedOnPurpose": [
+  "Achievements section (kept only in llms.txt)",
+  "Full surname everywhere",
+  "Coursework line",
+  "SHEILD project",
+  "Avatar"
+ ]
+}

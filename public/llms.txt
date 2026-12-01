@@ -1,0 +1,45 @@
+# Ravnit
+
+> Computer Science undergrad and Software Engineer building developer tools, AI agents, and systems software. AI Engineer Intern at BankIQ since July 2026, turning plain-English fraud policies into strict, production-ready rules.
+
+## Projects
+
+- [DRAG](https://dvlpr-drag.vercel.app/) ([source](https://github.com/yravnit/drag)): Answers questions about a codebase in plain English, grounded in the source files and cited back to them across 13 programming languages. The correct file lands in its top five results 98.6% of the time, and only changed files re-index for 4.3x faster updates. Multi-tenant isolation, rate limits and tiered quotas. Next.js, TypeScript, PostgreSQL, Vercel Workflows.
+- [PSH](https://github.com/yravnit/PSH): A Unix-style interactive shell built from scratch in Python. A custom state-machine parser handles 23,000+ commands per second, with OS-level process pipelines and job control. Verified with 170+ tests, including side-by-side comparisons against bash and dash on Linux, macOS and Windows.
+- [Snag](https://snag-agent.vercel.app/) ([source](https://github.com/yravnit/snag)): An AI agent that reads a company's public customer reviews and turns them into an engineering roadmap. It groups complaints into P0/P1 bugs (what to fix now versus later), ranks each fix by impact with the RICE framework, and exports ready-to-use user stories to Markdown or Word. Next.js, TypeScript, Gemini API, Firecrawl, Zod.
+
+## Experience
+
+- BankIQ, AI Engineer Intern, July 2026 to present. Built an AI assistant that turns plain-English fraud policies into schema-compliant rule configuration, with a pipeline using intermediate representations, schema validation and deterministic DSL rendering to cut syntactic errors.
+
+## Education
+
+- B.E. in Computer Science, Lokmanya Tilak College of Engineering, Koparkhairne, August 2023 to present.
+- HSC, Science Stream, K.J. Somaiya College of Science & Commerce, July 2021 to March 2023.
+
+## Achievements
+
+- AWS Certified Cloud Practitioner
+- 1st Prize, Hackstorm national level hackathon at JCE
+- 2nd Prize, Aimspark Hackathon
+- Selected for the Government of India's Smart India Hackathon in 2025 and 2026
+- Top-performing vision classifier at AI Odyssey 2.0 Hackathon 2026, earned an internship offer
+- 550+ DSA problems solved across LeetCode, CodeForces and GeeksforGeeks
+
+## Stack
+
+- Languages: Python, TypeScript, JavaScript, C++, SQL
+- AI and retrieval: LangGraph, LangChain, RAG, vector databases, Hugging Face
+- Web and APIs: Next.js, React, Node.js, Express
+- Data and infra: PostgreSQL, MongoDB, Docker, Cloudflare Workers, Git
+
+## Contact
+
+- Email: yravnit@gmail.com
+- [GitHub](https://github.com/yravnit)
+- [LinkedIn](https://www.linkedin.com/in/yravnit)
+- [LeetCode](https://leetcode.com/u/ravnit/)
+
+## Notes
+
+- The GitHub section on the site is built from the official GitHub REST API (search/commits and search/repositories) for public activity.

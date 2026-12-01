@@ -1,0 +1,194 @@
+{
+ "c": {
+  "name": "C",
+  "icon": "/icons/c.svg",
+  "brandLight": "#788592",
+  "brandDark": "#A8B9CC"
+ },
+ "cplusplus": {
+  "name": "C++",
+  "icon": "/icons/cplusplus.svg",
+  "brandLight": "#00599C",
+  "brandDark": "#00599C"
+ },
+ "python": {
+  "name": "Python",
+  "icon": "/icons/python.svg",
+  "brandLight": "#3776AB",
+  "brandDark": "#3776AB"
+ },
+ "javascript": {
+  "name": "JavaScript",
+  "icon": "/icons/javascript.svg",
+  "brandLight": "#B1A015",
+  "brandDark": "#F7DF1E"
+ },
+ "typescript": {
+  "name": "TypeScript",
+  "icon": "/icons/typescript.svg",
+  "brandLight": "#3178C6",
+  "brandDark": "#3178C6"
+ },
+ "sql": {
+  "name": "SQL",
+  "icon": "/icons/sql.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ },
+ "react": {
+  "name": "React",
+  "icon": "/icons/react.svg",
+  "brandLight": "#459CB4",
+  "brandDark": "#61DAFB"
+ },
+ "nextdotjs": {
+  "name": "Next.js",
+  "icon": "/icons/nextdotjs.svg",
+  "brandLight": "#000000",
+  "brandDark": "#E9F0F8"
+ },
+ "nodedotjs": {
+  "name": "Node.js",
+  "icon": "/icons/nodedotjs.svg",
+  "brandLight": "#5FA04E",
+  "brandDark": "#5FA04E"
+ },
+ "express": {
+  "name": "Express",
+  "icon": "/icons/express.svg",
+  "brandLight": "#0A0A0A",
+  "brandDark": "#E9F0F8"
+ },
+ "postgresql": {
+  "name": "PostgreSQL",
+  "icon": "/icons/postgresql.svg",
+  "brandLight": "#4169E1",
+  "brandDark": "#4169E1"
+ },
+ "mongodb": {
+  "name": "MongoDB",
+  "icon": "/icons/mongodb.svg",
+  "brandLight": "#47A248",
+  "brandDark": "#47A248"
+ },
+ "docker": {
+  "name": "Docker",
+  "icon": "/icons/docker.svg",
+  "brandLight": "#2496ED",
+  "brandDark": "#2496ED"
+ },
+ "cicd": {
+  "name": "CI/CD",
+  "icon": "/icons/cicd.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ },
+ "cloudflareworkers": {
+  "name": "Cloudflare Workers",
+  "icon": "/icons/cloudflareworkers.svg",
+  "brandLight": "#F38020",
+  "brandDark": "#F38020"
+ },
+ "git": {
+  "name": "Git",
+  "icon": "/icons/git.svg",
+  "brandLight": "#F03C2E",
+  "brandDark": "#F03C2E"
+ },
+ "langgraph": {
+  "name": "LangGraph",
+  "icon": "/icons/langgraph.svg",
+  "brandLight": "#5B90B7",
+  "brandDark": "#7FC8FF"
+ },
+ "langchain": {
+  "name": "LangChain",
+  "icon": "/icons/langchain.svg",
+  "brandLight": "#5B90B7",
+  "brandDark": "#7FC8FF"
+ },
+ "huggingface": {
+  "name": "Hugging Face",
+  "icon": "/icons/huggingface.svg",
+  "brandLight": "#B79715",
+  "brandDark": "#FFD21E"
+ },
+ "rag": {
+  "name": "RAG",
+  "icon": "/icons/rag.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ },
+ "vec": {
+  "name": "Vector databases",
+  "icon": "/icons/vec.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ },
+ "vercel": {
+  "name": "Vercel Workflows",
+  "icon": "/icons/vercel.svg",
+  "brandLight": "#000000",
+  "brandDark": "#E9F0F8"
+ },
+ "pipes": {
+  "name": "OS Pipelines",
+  "icon": "/icons/pipes.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ },
+ "fsm": {
+  "name": "Parser FSM",
+  "icon": "/icons/fsm.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ },
+ "firecrawl": {
+  "name": "Firecrawl",
+  "icon": "/icons/firecrawl.svg",
+  "brandLight": "#E8590C",
+  "brandDark": "#FF8A4C"
+ },
+ "zod": {
+  "name": "Zod",
+  "icon": "/icons/zod.svg",
+  "brandLight": "#408AFF",
+  "brandDark": "#408AFF"
+ },
+ "googlegemini": {
+  "name": "Gemini API",
+  "icon": "/icons/googlegemini.svg",
+  "brandLight": "#8E75B2",
+  "brandDark": "#8E75B2"
+ },
+ "github": {
+  "name": "GitHub",
+  "icon": "/icons/github.svg",
+  "brandLight": "#181717",
+  "brandDark": "#E9F0F8"
+ },
+ "gmail": {
+  "name": "Gmail",
+  "icon": "/icons/gmail.svg",
+  "brandLight": "#EA4335",
+  "brandDark": "#EA4335"
+ },
+ "leetcode": {
+  "name": "LeetCode",
+  "icon": "/icons/leetcode.svg",
+  "brandLight": "#FFA116",
+  "brandDark": "#FFA116"
+ },
+ "linkedin": {
+  "name": "LinkedIn",
+  "icon": "/icons/linkedin.svg",
+  "brandLight": "#0A66C2",
+  "brandDark": "#4C9BEA"
+ },
+ "cv": {
+  "name": "CV",
+  "icon": "/icons/cv.svg",
+  "brandLight": "#0F2D8F",
+  "brandDark": "#7FA7E5"
+ }
+}
