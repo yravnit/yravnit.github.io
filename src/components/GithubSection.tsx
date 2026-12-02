@@ -1,15 +1,8 @@
-import { cacheLife } from "next/cache";
 import content from "@/data/content.json";
 import type { Commit } from "@/lib/data";
 import { TechIcon } from "./TechIcon";
 
 const WEEK = 6048e5;
-
-async function currentTime() {
-  "use cache";
-  cacheLife("hours");
-  return Date.now();
-}
 
 function shortDate(iso: string) {
   return new Date(iso).toLocaleDateString("en-US", {
@@ -37,7 +30,7 @@ function weeklyActivity(commits: Commit[], now: number) {
 
 export default async function GithubSection({ commits }: { commits: Commit[] }) {
   const { user, profile, excludeRepo, recentCount } = content.github;
-  const weeks = weeklyActivity(commits, await currentTime());
+  const weeks = weeklyActivity(commits, Date.now());
   const max = Math.max(...weeks, 1);
   const recent = commits
     .filter((commit) => commit.r.toLowerCase() !== excludeRepo.toLowerCase())

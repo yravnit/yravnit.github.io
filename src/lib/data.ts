@@ -1,4 +1,3 @@
-import { cacheLife } from "next/cache";
 import content from "@/data/content.json";
 import snapshot from "@/data/github-snapshot.json";
 
@@ -15,9 +14,6 @@ type Snapshot = { items: Commit[] };
 const gh = content.github;
 
 export async function getCommits(): Promise<Commit[]> {
-  "use cache";
-  cacheLife("hours");
-
   try {
     const res = await fetch(
       `https://api.github.com/search/commits?q=author:${gh.user}&sort=author-date&order=desc&per_page=100`,
@@ -58,9 +54,6 @@ export async function getCommits(): Promise<Commit[]> {
 export type Weather = { temp: number; code: number; day: boolean };
 
 export async function getWeather(): Promise<Weather> {
-  "use cache";
-  cacheLife("minutes");
-
   const { lat, lon, fallbackTemp, fallbackCode } = content.meta.weather;
 
   try {

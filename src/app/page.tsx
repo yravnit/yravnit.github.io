@@ -11,8 +11,6 @@ import Motion from "@/components/Motion";
 import { TechIcon } from "@/components/TechIcon";
 import ThemeToggle from "@/components/ThemeToggle";
 
-export const instant = false;
-
 const techNames = Object.fromEntries(
   Object.entries(tech).map(([id, item]) => [id, item.name]),
 ) as Record<string, string>;
@@ -64,13 +62,6 @@ export default async function Home() {
 
   const [bioBefore, bioAfter] = content.bio[1].split("BankIQ");
 
-  const istTime = new Date().toLocaleTimeString("en-GB", {
-    timeZone: content.meta.timezone,
-    hour: "2-digit",
-    minute: "2-digit",
-    hour12: false,
-  });
-
   return (
     <>
       <div id="top">
@@ -102,7 +93,7 @@ export default async function Home() {
             <p className="lead">{content.bio[0]}</p>
             <div className="sub">
               <span className="tm">
-                <Clock initial={istTime} />, {weather.temp}° {content.meta.location}
+                <Clock timeZone={content.meta.timezone} />, {weather.temp}° {content.meta.location}
                 <img
                   className="wi"
                   src={`/icons/weather/${weatherIcon(weather.code, weather.day)}.svg`}

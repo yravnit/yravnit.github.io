@@ -12,10 +12,14 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000).
 
 ```bash
-npm run build   # production build
+npm run build   # production build -> out/
 npm run lint    # eslint
-npm start       # serve the build
+npx serve out   # preview the static export
 ```
+
+## Deploy
+
+Pushing to `main` builds a static export and publishes it to GitHub Pages at [ravnit.is-a.dev](https://ravnit.is-a.dev) through `.github/workflows/deploy.yml`. That workflow also runs hourly to rebuild the GitHub feed and weather, which are fetched at build time.
 
 ## Stack
 
@@ -37,7 +41,7 @@ public/         icons, logos, images, media, llms.txt
 
 ## Data
 
-GitHub commits and the Mumbai temperature are fetched server-side and cached. Both fall back to bundled values if the requests fail. Set `GITHUB_TOKEN` to raise GitHub API limits.
+GitHub commits and the Mumbai temperature are fetched at build time, with the GitHub feed refreshed by the hourly deploy. Both fall back to bundled values if the requests fail. The workflow passes `GITHUB_TOKEN` for the GitHub API; set it locally to raise limits.
 
 ## Content
 
