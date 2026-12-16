@@ -1,6 +1,7 @@
 {
  "meta": {
-  "title": "Ravnit",
+  "title": "Ravnit's Portfolio",
+  "awayTitle": "the clouds miss you ;(",
   "nameDisplayed": "Ravnit",
   "logoWordmark": "RVNT",
   "location": "Mumbai",
@@ -195,6 +196,42 @@
  "footer": {
   "left": "© 2026 Ravnit. All rights reserved.",
   "right": "llms.txt"
+ },
+ "ui": {
+  "weather": {
+   "label": "Temperature {value}. Switch to {unit}.",
+   "celsius": "Celsius",
+   "fahrenheit": "Fahrenheit"
+  },
+  "copyEmail": {
+   "label": "Copy email address",
+   "copied": "Copied",
+   "failed": "Copy failed"
+  },
+  "activity": {
+   "label": "Weekly commit activity",
+   "one": "{count} commit · {range}",
+   "other": "{count} commits · {range}"
+  },
+  "tilt": {
+   "trigger": "tilt",
+   "on": "tilt on",
+   "off": "tilt off",
+   "label": "Tilt clouds with device motion",
+   "activeLabel": "Turn off cloud tilt",
+   "denied": "Motion access is blocked. You can allow it in browser settings."
+  },
+  "gift": {
+   "trigger": "gng?",
+   "triggerLabel": "gng? Open gift note",
+   "label": "Full name",
+   "checking": "Checking…",
+   "empty": "Enter your full name first.",
+   "notFound": "No note under that name. Check the spelling and try again.",
+   "error": "Couldn't check that right now. Try again.",
+   "for": "For {name}",
+   "close": "Close"
+  }
  },
  "removedOnPurpose": [
   "Achievements section (kept only in llms.txt)",

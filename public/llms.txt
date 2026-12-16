@@ -1,12 +1,12 @@
 # Ravnit
 
-> Computer Science undergrad and Software Engineer building developer tools, AI agents, and systems software. AI Engineer Intern at BankIQ since July 2026, turning plain-English fraud policies into strict, production-ready rules.
+> Computer Science undergrad and Software Engineer building developer tools, AI agents, systems software, backend engineering, and infrastructure. AI Engineer Intern at BankIQ since July 2026, turning plain-English fraud policies into strict, production-ready rules.
 
 ## Projects
 
 - [DRAG](https://dvlpr-drag.vercel.app/) ([source](https://github.com/yravnit/drag)): Answers questions about a codebase in plain English, grounded in the source files and cited back to them across 13 programming languages. The correct file lands in its top five results 98.6% of the time, and only changed files re-index for 4.3x faster updates. Multi-tenant isolation, rate limits and tiered quotas. Next.js, TypeScript, PostgreSQL, Vercel Workflows.
 - [PSH](https://github.com/yravnit/PSH): A Unix-style interactive shell built from scratch in Python. A custom state-machine parser handles 23,000+ commands per second, with OS-level process pipelines and job control. Verified with 170+ tests, including side-by-side comparisons against bash and dash on Linux, macOS and Windows.
-- [Snag](https://snag-agent.vercel.app/) ([source](https://github.com/yravnit/snag)): An AI agent that reads a company's public customer reviews and turns them into an engineering roadmap. It groups complaints into P0/P1 bugs (what to fix now versus later), ranks each fix by impact with the RICE framework, and exports ready-to-use user stories to Markdown or Word. Next.js, TypeScript, Gemini API, Firecrawl, Zod.
+- [Snag](https://snag-agent.vercel.app/) ([source](https://github.com/yravnit/snag)): An AI agent that converts customer feedback into a prioritized engineering roadmap. It clusters complaints, ranks fixes with the RICE framework, and generates actionable user stories exported to Markdown or Word. Next.js, TypeScript, Gemini API, Firecrawl, Zod.
 
 ## Experience
 
@@ -39,7 +39,3 @@
 - [GitHub](https://github.com/yravnit)
 - [LinkedIn](https://www.linkedin.com/in/yravnit)
 - [LeetCode](https://leetcode.com/u/ravnit/)
-
-## Notes
-
-- The GitHub section on the site is built from the official GitHub REST API (search/commits and search/repositories) for public activity.

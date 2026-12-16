@@ -1,15 +1,16 @@
-import { readFile } from "node:fs/promises";
-import { join } from "node:path";
-import type { CSSProperties } from "react";
+import { Fragment, type CSSProperties } from "react";
 import content from "@/data/content.json";
 import tech from "@/data/tech.json";
 import { getCommits, getWeather } from "@/lib/data";
 import Clock from "@/components/Clock";
+import CloudTilt from "@/components/CloudTilt";
+import CopyEmail from "@/components/CopyEmail";
+import GiftNote from "@/components/GiftNote";
 import GithubSection from "@/components/GithubSection";
-import LlmsDialog from "@/components/LlmsDialog";
 import Motion from "@/components/Motion";
 import { TechIcon } from "@/components/TechIcon";
 import ThemeToggle from "@/components/ThemeToggle";
+import Weather from "@/components/Weather";
 
 const techNames = Object.fromEntries(
   Object.entries(tech).map(([id, item]) => [id, item.name]),
@@ -54,11 +55,7 @@ const weatherIcon = (code: number, day: boolean) => {
 };
 
 export default async function Home() {
-  const [commits, weather, llms] = await Promise.all([
-    getCommits(),
-    getWeather(),
-    readFile(join(process.cwd(), "public", "llms.txt"), "utf8"),
-  ]);
+  const [commits, weather] = await Promise.all([getCommits(), getWeather()]);
 
   const [bioBefore, bioAfter] = content.bio[1].split("BankIQ");
 
@@ -93,15 +90,15 @@ export default async function Home() {
             <p className="lead">{content.bio[0]}</p>
             <div className="sub">
               <span className="tm">
-                <Clock timeZone={content.meta.timezone} />, {weather.temp}° {content.meta.location}
-                <img
-                  className="wi"
-                  src={`/icons/weather/${weatherIcon(weather.code, weather.day)}.svg`}
-                  alt=""
-                  aria-hidden="true"
-                  width={22}
-                  height={22}
+                <span className="tw">
+                  <Clock timeZone={content.meta.timezone} />,
+                </span>
+                <Weather
+                  temp={weather.temp}
+                  icon={weatherIcon(weather.code, weather.day)}
+                  location={content.meta.location}
                 />
+                <CloudTilt />
               </span>
             </div>
           </div>
@@ -113,18 +110,28 @@ export default async function Home() {
             {bioAfter}
           </p>
           <div className="ct">
-            {content.contact.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                {...(item.href.startsWith("http")
-                  ? { target: "_blank", rel: "noopener" }
-                  : {})}
-              >
-                <TechIcon id={item.icon} />
-                {item.label}
-              </a>
-            ))}
+            {content.contact.map((item) => {
+              const link = (
+                <a
+                  href={item.href}
+                  {...(item.href.startsWith("http")
+                    ? { target: "_blank", rel: "noopener" }
+                    : {})}
+                >
+                  <TechIcon id={item.icon} />
+                  <span className="lb">{item.label}</span>
+                </a>
+              );
+
+              return item.href.startsWith("mailto:") ? (
+                <span className="em" key={item.label}>
+                  {link}
+                  <CopyEmail email={item.href.slice("mailto:".length)} />
+                </span>
+              ) : (
+                <Fragment key={item.label}>{link}</Fragment>
+              );
+            })}
           </div>
         </div>
 
@@ -179,12 +186,12 @@ export default async function Home() {
                   <div className="pls">
                     {project.live ? (
                       <a className="pl" href={project.live} target="_blank" rel="noopener">
-                        Live ↗
+                        Live <span className="arw" aria-hidden="true">↗</span>
                       </a>
                     ) : null}
                     <a className="pl" href={project.code} target="_blank" rel="noopener">
                       <TechIcon id="github" />
-                      Code
+                      <span className="lb">Code</span>
                     </a>
                   </div>
                 </div>
@@ -228,7 +235,12 @@ export default async function Home() {
         </div>
         <div className="ft">
           <span>{content.footer.left}</span>
-          <LlmsDialog text={llms} />
+          <div className="flinks">
+            <GiftNote />
+            <a className="lt" href="/llms.txt" target="_blank" rel="noopener">
+              {content.footer.right}
+            </a>
+          </div>
         </div>
       </footer>
 

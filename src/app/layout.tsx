@@ -3,6 +3,8 @@ import localFont from "next/font/local";
 import { Instrument_Serif } from "next/font/google";
 import "@ui-sdk/core/web.css";
 import "./globals.css";
+import content from "@/data/content.json";
+import TabTitle from "@/components/TabTitle";
 
 const figtree = localFont({
   src: "./fonts/Figtree-latin-wght.woff2",
@@ -43,7 +45,7 @@ const instrument = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Ravnit",
+  title: content.meta.title,
   description:
     "Computer Science undergrad and Software Engineer based in Mumbai, building developer tools, AI agents, and systems software.",
 };
@@ -54,20 +56,23 @@ export const viewport: Viewport = {
   viewportFit: "cover",
 };
 
-const modeScript = `(function(){try{var m=localStorage.getItem("mode");var ok=m==="light"||m==="dark"||m==="mono";document.documentElement.dataset.mode=ok?m:(matchMedia("(prefers-color-scheme: light)").matches?"light":"dark")}catch(e){document.documentElement.dataset.mode="dark"}})();`;
+const modeScript = `(function(){try{var m=localStorage.getItem("mode");var ok=m==="light"||m==="dark"||m==="mono";document.documentElement.dataset.mode=ok?m:"light"}catch(e){document.documentElement.dataset.mode="light"}})();`;
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      data-mode="dark"
+      data-mode="light"
       suppressHydrationWarning
       className={`${figtree.variable} ${valley.variable} ${paper.variable} ${ethnocentric.variable} ${instrument.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: modeScript }} />
       </head>
-      <body>{children}</body>
+      <body>
+        <TabTitle />
+        {children}
+      </body>
     </html>
   );
 }

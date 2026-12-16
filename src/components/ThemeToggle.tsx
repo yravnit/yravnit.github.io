@@ -30,7 +30,7 @@ export default function ThemeToggle() {
     const root = document.documentElement;
     const current = MODES.includes(root.dataset.mode as Mode)
       ? (root.dataset.mode as Mode)
-      : "dark";
+      : "light";
     const next = MODES[(MODES.indexOf(current) + 1) % MODES.length];
 
     root.dataset.mode = next;

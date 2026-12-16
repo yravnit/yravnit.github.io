@@ -1,15 +1,18 @@
 import content from "@/data/content.json";
 import type { Commit } from "@/lib/data";
+import ActivityBars from "./ActivityBars";
 import { TechIcon } from "./TechIcon";
 
 const WEEK = 6048e5;
 
+const day = new Intl.DateTimeFormat("en-US", {
+  month: "short",
+  day: "numeric",
+  timeZone: content.meta.timezone,
+});
+
 function shortDate(iso: string) {
-  return new Date(iso).toLocaleDateString("en-US", {
-    month: "short",
-    day: "numeric",
-    timeZone: "Asia/Kolkata",
-  });
+  return day.format(new Date(iso));
 }
 
 function weeklyActivity(commits: Commit[], now: number) {
@@ -25,13 +28,21 @@ function weeklyActivity(commits: Commit[], now: number) {
     if (index < count) weeks[count - 1 - index] += 1;
   });
 
-  return weeks;
+  const labels = weeks.map((_, index) => {
+    const back = count - 1 - index;
+    return `${day.format(now - (back + 1) * WEEK)}–${day.format(now - back * WEEK)}`;
+  });
+
+  return { weeks, labels };
 }
 
 export default async function GithubSection({ commits }: { commits: Commit[] }) {
   const { user, profile, excludeRepo, recentCount } = content.github;
-  const weeks = weeklyActivity(commits, Date.now());
-  const max = Math.max(...weeks, 1);
+  // Anchor the chart to the newest commit instead of the build clock (pure, deterministic).
+  const { weeks, labels } = weeklyActivity(
+    commits,
+    Math.max(0, ...commits.map((c) => +new Date(c.d))),
+  );
   const recent = commits
     .filter((commit) => commit.r.toLowerCase() !== excludeRepo.toLowerCase())
     .slice(0, recentCount);
@@ -46,23 +57,7 @@ export default async function GithubSection({ commits }: { commits: Commit[] }) 
         </a>
       </h2>
 
-      <div className="gb">
-        {weeks.map((count, index) => {
-          const ratio = count / max;
-          return (
-            <i
-              key={index}
-              title={`${count} commit${count === 1 ? "" : "s"}`}
-              style={{
-                height: count ? 6 + Math.round(ratio * 14) : 4,
-                background: count
-                  ? `rgba(var(--ac), ${(0.35 + 0.65 * ratio).toFixed(2)})`
-                  : "rgba(var(--fg-rgb), .14)",
-              }}
-            />
-          );
-        })}
-      </div>
+      <ActivityBars weeks={weeks} labels={labels} />
 
       <div>
         {recent.map((commit) => (
