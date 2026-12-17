@@ -1302,17 +1302,20 @@ body:has(.gmodal[open]) {
 
 @media (max-width: 599px) {
   .ft {
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 8px;
-  }
-
-  .ft > span {
-    align-self: flex-start;
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    font-size: clamp(10.5px, 3.35vw, 13px);
   }
 
   .flinks {
     position: static;
+    margin-left: auto;
+    gap: 10px;
+  }
+
+  .gc,
+  .lt {
+    font-size: clamp(10.5px, 3.2vw, 12px);
   }
 
   .gmsg {
