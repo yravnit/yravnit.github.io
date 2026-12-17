@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { TextMorph } from "torph/react";
 import content from "@/data/content.json";
+import { fetchWeatherNow, weatherIcon } from "@/lib/weather";
 
 type Unit = "c" | "f";
 
@@ -13,16 +14,38 @@ const formatTemp = (celsius: number, unit: Unit) =>
 
 export default function Weather({
   temp,
-  icon,
+  code,
+  day,
   location,
 }: {
   temp: number;
-  icon: string;
+  code: number;
+  day: boolean;
   location: string;
 }) {
   const [unit, setUnit] = useState<Unit>("c");
-  const label = formatTemp(temp, unit);
+  const [now, setNow] = useState({ temp, code, day });
+
+  useEffect(() => {
+    let alive = true;
+
+    const refresh = async () => {
+      const latest = await fetchWeatherNow();
+      if (alive && latest) setNow(latest);
+    };
+
+    refresh();
+    const timer = setInterval(refresh, 60 * 60 * 1000);
+
+    return () => {
+      alive = false;
+      clearInterval(timer);
+    };
+  }, []);
+
+  const label = formatTemp(now.temp, unit);
   const next = unit === "c" ? UI.fahrenheit : UI.celsius;
+  const icon = weatherIcon(now.code, now.day);
 
   return (
     <span className="wx">

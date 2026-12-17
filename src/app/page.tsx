@@ -35,25 +35,6 @@ const stack = (ids: string[]) =>
 const rich = (text: string) =>
   text.split("**").map((part, index) => (index % 2 ? <b key={index}>{part}</b> : part));
 
-// WMO weather code + day/night, mapped to the local Meteocons SVGs.
-const weatherIcon = (code: number, day: boolean) => {
-  const t = day ? "day" : "night";
-  if (code === 0 || code === 1) return `clear-${t}`;
-  if (code === 2) return `partly-cloudy-${t}`;
-  if (code === 3) return `overcast-${t}`;
-  if (code === 45 || code === 48) return `fog-${t}`;
-  if (code >= 51 && code <= 55) return "drizzle";
-  if (code === 56 || code === 57) return "sleet";
-  if (code === 66 || code === 67) return "sleet";
-  if (code >= 61 && code <= 65) return "rain";
-  if (code >= 71 && code <= 77) return "snow";
-  if (code >= 80 && code <= 82) return "rain";
-  if (code === 85 || code === 86) return "snow";
-  if (code === 95) return `thunderstorms-${t}`;
-  if (code >= 96) return "hail";
-  return `clear-${t}`;
-};
-
 export default async function Home() {
   const [commits, weather] = await Promise.all([getCommits(), getWeather()]);
 
@@ -95,7 +76,8 @@ export default async function Home() {
                 </span>
                 <Weather
                   temp={weather.temp}
-                  icon={weatherIcon(weather.code, weather.day)}
+                  code={weather.code}
+                  day={weather.day}
                   location={content.meta.location}
                 />
                 <CloudTilt />
